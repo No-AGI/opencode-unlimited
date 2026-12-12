@@ -1,0 +1,23 @@
+{
+  "name": "overflux",
+  "version": "1.0.0",
+  "description": "Tor-powered identity rotation layer for rate-limited APIs for OpenCode",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [
+    "tor",
+    "proxy",
+    "rate-limit",
+    "opencode",
+    "identity-rotation",
+    "socks5",
+    "anonymity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "socks-proxy-agent": "^8.0.0"
+  }
+}
